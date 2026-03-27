@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Home | TKP Forms</title>
+  <link href="images/tkp_logo.png" type="icon/png" rel="icon">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+  <style>
+    ul li a{
+      color: white;
+      text-decoration: none;
+      list-style-type: circle;
+      font-size: 18px;
+      font-family: "Roboto", sans-serif;
+      font-weight: 100;
+      font-style: normal;
+    }
+
+    #list li::marker{
+      color: white;
+    }
+    .card{
+      height: 180px;
+      box-shadow: 10px 10px 10px rgba(0,0,0,0.5);
+      margin-top: 20px;
+      background: #683c72;
+    }
+
+
+
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-sm navbar-dark" style="background-color: black;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"><img src="images/tkp_logo.png" style="width: 50px; height: auto" alt=""></a>
+    <a class="navbar-brand text-white" href="/">TKP Forms</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar" style="height: 20px">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link text-white" href="/" style="text-decoration: none">
+          <i class="fa fa-home" style="font-size:18px; color: white"></i>
+          Home</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <!-- <input class="form-control me-2" type="text" placeholder="Search"> -->
+        <a class="btn btn-link" href="/login" style="color: white; text-decoration: none">
+        <i class="fa fa-sign-in" style="font-size:18px; color: white"></i>
+          Login
+        </a>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+<div class="Logo-image" style="padding-top: 10vh">
+      <center><img src="images/tkp_logo.png" style="width: 100px; height: auto" alt="" data-aos="flip-left"></center>
+      <center><span style='"Roboto", sans-serif; font-size: 25px;'>Join <b style="background-color: rgba(160, 32, 240, 0.5)">The Kingdom Projects - TKP</b> in her Projects</span></center>
+</div><hr>
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card" data-aos="fade-up">
+        <div class="card-body">
+          <p>
+            <ul id="list">
+              <li><a href="/teacher-in-mission/register">Teachers in Mission</a></li>
+              <li><a href="/student-in-mission/register">Stdents in Mission</a></li>
+              <li><a href="/missionary-experience-and-exposure/register">Missionary Exposure & Experience</a></li>
+            </ul>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card" data-aos="fade-left">
+        <div class="card-body">
+          <p>
+            <ul id="list">
+              <li><a href="/professional-in-mission/register">Professionals in Mission</a></li>
+              <li><a href="/tentmaker-institute/register">Tentmakers Institute</a></li>
+              <li><a href="/campus-evangelism-and-mission/register">Campus Evenagelism & Missions Secretaries Summit (CEMSS)</a></li>
+            </ul>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card" data-aos="fade-up-left">
+        <div class="card-body">
+          <p>
+            <ul id="list">
+              <li><a href="/retired-but-not-tired/register">Retired But Not Tired</a></li>
+              <li><a href="/festival-of-mercy/register">Festival of Mercy</a></li>
+              <li><a href="/touching-lives-at-christmas/register">Touching Lives at Christmas</a></li>
+              <li><a href="/international-leadership-retreat/register">Touching Lives at Christmas International Retreat</a></li>
+            </ul>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  AOS.init({
+    duration: 600
+  });
+</script>
+</body>
+</html>
+
+
